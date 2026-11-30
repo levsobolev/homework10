@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BankLibrary/BankLibrary.csproj" Id="7daf925e-ea06-45ae-bdb2-6c321dd7caee" />
+  <Project Path="BuilbLibrary/BuilbLibrary.csproj" Id="6097008a-3a38-4741-a8e7-5d75286b5bed" />
+  <Project Path="fordina/fordina.csproj" />
+  <Project Path="fortumakov/fortumakov.csproj" />
+</Solution>
